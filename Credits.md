@@ -1,5 +1,3 @@
-# Credits
-
 * Kerbal Space Program by Squad
 * Gemini pods and parts by Beale
 * Titan II, III Rocket parts Cobalt Wolf
