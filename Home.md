@@ -1,7 +1,5 @@
 <br>
 <br>
-<br>
-<br>
 # T.R.A.I.L.S.
 # Familiarization
 # Manual
