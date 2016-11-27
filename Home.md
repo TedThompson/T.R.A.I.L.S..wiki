@@ -1,11 +1,7 @@
-<br>
-<br>
 # T.R.A.I.L.S.
 # Familiarization
 # Manual
-
 ![TMI Logo](http://i.imgur.com/Y7iDsEr.png)
-
 ## Parts and Their
 ## Suggested Configurations
 <br>
