@@ -1,1 +1,1 @@
-T.R.A.I.L.S.
+T.R.A.I.L.S. Manual - Contents &copy;2016 Ted Thompson - All Rights Reserved
