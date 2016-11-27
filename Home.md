@@ -1,0 +1,14 @@
+<br>
+<br>
+<br>
+<br>
+# T.R.A.I.L.S.
+# Familiarization
+# Manual
+
+![TMI Logo](http://i.imgur.com/Y7iDsEr.png)
+
+## Parts and Their
+## Suggested Configurations
+<br>
+> THIS DOCUMENT SUPERCEDES ALL PREVIOUSLY PUBLISHED DATA, WARRANTY VOID IF INSTRUCTIONS ARE NOT FOLLOWED FULLY, INSTRUCTIONS MAY BE OMITTED, TMI ASSUMES NO RESPONSIBLITY FOR INCOMPLETE OR INACCURATE DATA
