@@ -2,6 +2,7 @@
 
 |<img src="http://i.imgur.com/7JOzpmn.png?1" width="200" height="0" align="left">|<img src="http://i.imgur.com/7JOzpmn.png?1" width="200" height="0" align="left">|
 |---------------------|-----------------------------|
+| Category | Pods |
 | Mass                | 1.16t                       |
 | Tolerance           | 20.0 m/s Impact             |
 | Tolerance           | 50 Gees, 4,000 kPA Pressure |
