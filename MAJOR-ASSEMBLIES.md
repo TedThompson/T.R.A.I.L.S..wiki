@@ -6,6 +6,7 @@ Capsule / Vessel Components
 * **[[M–C32 Nose Docking Mechanism]]**
 * **[[M–C32F Docking Port]]**
 * **[[M–KZR Heatshield]]**
+* **[[Heatshield (1.5m)]]**
 * **[[G Launch Escape System]]**
 
 Booster Compnents (Janus)
