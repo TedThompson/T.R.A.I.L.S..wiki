@@ -1,3 +1,4 @@
+<style>.markdown-body table th, .markdown-body table td {border: 0px;};</style>
 | <img src="http://i.imgur.com/3J4ZcUQ.png?1" align="left"> | <img src="http://i.imgur.com/OK2V16o.png?1" align="right"> |
 |---|---|
 | <img src="http://i.imgur.com/faaUxHg.png?1" width="50%" height="0"> | <img src="http://i.imgur.com/faaUxHg.png?1" width="50%" height="0"> |
