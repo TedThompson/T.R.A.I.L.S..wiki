@@ -1,6 +1,6 @@
-<img src="http://i.imgur.com/weCsaUH.png?1" width="495" align="left">
+<img src="http://i.imgur.com/weCsaUH.png?3" width="495" align="left">
 
-|<img src="http://i.imgur.com/weCsaUH.png?1" width="200" height="0" align="left">|<img src="http://i.imgur.com/weCsaUH.png?1" width="200" height="0" align="left">|
+|<img src="http://i.imgur.com/weCsaUH.png?3" width="200" height="0" align="left">|<img src="http://i.imgur.com/weCsaUH.png?3" width="200" height="0" align="left">|
 |---------------------|-----------------------------|
 | Category | Fuel Tanks |
 | Mass                | 6.1875 t                       |
