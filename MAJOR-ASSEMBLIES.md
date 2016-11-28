@@ -9,7 +9,7 @@ Capsule / Vessel Components
 * **[[Heatshield (1.5m)]]**
 * **[[G Launch Escape System]]**
 
-Booster Compnents (Janus)
+Booster Components (Janus)
 * **[[TMI–600 Fuel Tank]]**
 * **[[TMI–1100 Fuel Tank]]**
 * **[[TMI–1900 Fuel Tank]]**
@@ -17,3 +17,7 @@ Booster Compnents (Janus)
 * **[[JLV–250 "Lelantos" Liquid Fuel Engine]]**
 * **[[JLV–675 "Pallas" Liquid Fuel Engine]]**
 * **[[JLV–T–51 "Metis" Liquid Fuel Engine]]**
+
+Miscellaneous Components
+* **[[Structural Adapters]]**
+* **[[Decouplers]]**
