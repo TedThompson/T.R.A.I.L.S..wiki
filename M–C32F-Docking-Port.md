@@ -8,3 +8,5 @@
 | Tolerance           | 50 Gees, 4,000 kPA Pressure |
 | Max. Temp. Int/Skin | 2000/2000 K                 |
 | Cost                | √450.00                   |
+
+Couples only to [[M–C32 Nose Docking Mechanism]]
