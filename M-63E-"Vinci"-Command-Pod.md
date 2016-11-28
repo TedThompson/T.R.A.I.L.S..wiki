@@ -9,7 +9,5 @@
 | Crew Capacity       | 2                           |
 | Elec. Charge        | 100                         |
 | Mono Propellant     | 40                          |
-| Liquid Fuel         | 0                           |
-| Oxidizer            | 0                           |
 | Cost                | √1,000.00                   |
 
