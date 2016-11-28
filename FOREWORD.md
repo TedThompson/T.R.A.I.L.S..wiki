@@ -1,3 +1,6 @@
+| <img src="http://i.imgur.com/3J4ZcUQ.png?1" align="left"> | <img src="http://i.imgur.com/OK2V16o.png?1" align="right"> |
+|---|---|
+| <img src="http://i.imgur.com/faaUxHg.png?1" width="50%" height="0"> | <img src="http://i.imgur.com/faaUxHg.png?1" width="50%" height="0"> |
 The purpose of this manual is to present, clearly and concisely, the description
 and operation of the T.R.A.I.L.S. spacecraft systems and major components. The primary
 usages of the manual are as a familiarization-indoctrination aid, and as
