@@ -3,4 +3,5 @@
 2. **[[INTRODUCTION]]**
 3. **[[MISSION SPACECRAFT]]**
 1. **[[MAJOR ASSEMBLIES]]**
+3. **[[CABIN INTERIOR ARRANGEMENT]]**
 9. **[[Credits]]**
