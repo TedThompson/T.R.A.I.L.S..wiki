@@ -7,3 +7,9 @@
 | Tolerance           | 50 Gees, 4,000 kPA Pressure |
 | Max. Temp. Int/Skin | 3400/3400 K                 |
 | Crew Capacity       | 2                           |
+| Elec. Charge        | 100                         |
+| Mono Propellant     | 40                          |
+| Liquid Fuel         | 0                           |
+| Oxidizer            | 0                           |
+| Cost                | √1,000.00                   |
+
