@@ -1,1 +1,1 @@
-<table><tr><td><img src="http://i.imgur.com/3J4ZcUQ.png?1" align="left"></td><td><img src="http://i.imgur.com/OK2V16o.png?1" align="right"></td></tr><tr height="0"><td colspan=2 align="center"><img src="http://i.imgur.com/faaUxHg.png?1" width="100%" height="0">T.R.A.I.L.S. Manual - Contents &copy;2016 Ted Thompson - All Rights Reserved</td></tr></table>
+<img src="http://i.imgur.com/3J4ZcUQ.png?1" align="left"><p align="center">T.R.A.I.L.S. Manual - Contents &copy;2016 Ted Thompson - All Rights Reserved<img src="http://i.imgur.com/OK2V16o.png?1" align="right">
