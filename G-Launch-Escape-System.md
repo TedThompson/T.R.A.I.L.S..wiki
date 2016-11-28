@@ -1,6 +1,6 @@
-<img src="http://i.imgur.com/YpiQbUS.png" width="495" align="left">
+<img src="http://i.imgur.com/YpiQbUS.png?1" width="495" align="left">
 
-|<img src="http://i.imgur.com/YpiQbUS.png" width="200" height="0" align="left">|<img src="http://i.imgur.com/YpiQbUS.png" width="200" height="0" align="left">|
+|<img src="http://i.imgur.com/YpiQbUS.png?1" width="200" height="0" align="left">|<img src="http://i.imgur.com/YpiQbUS.png?1" width="200" height="0" align="left">|
 |---------------------|-----------------------------|
 | Mass                | 1.125t                       |
 | Tolerance           | 15.0 m/s Impact             |
