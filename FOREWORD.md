@@ -1,7 +1,4 @@
-<style>.markdown-body table th, .markdown-body table td { border: 0px; };</style>
-| <img src="http://i.imgur.com/3J4ZcUQ.png?1" align="left"> | <img src="http://i.imgur.com/OK2V16o.png?1" align="right"> |
-|---|---|
-| <img src="http://i.imgur.com/faaUxHg.png?1" width="50%" height="0"> | <img src="http://i.imgur.com/faaUxHg.png?1" width="50%" height="0"> |
+<table><tr><td><img src="http://i.imgur.com/3J4ZcUQ.png?1" align="left"></td><td><img src="http://i.imgur.com/OK2V16o.png?1" align="right"></td></tr><tr><td colspan=2><img src="http://i.imgur.com/faaUxHg.png?1" width="100%" height="0"></td></tr></table>
 The purpose of this manual is to present, clearly and concisely, the description
 and operation of the T.R.A.I.L.S. spacecraft systems and major components. The primary
 usages of the manual are as a familiarization-indoctrination aid, and as
