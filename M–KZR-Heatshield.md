@@ -2,7 +2,7 @@
 
 |<img src="http://i.imgur.com/UR9rIGc.png?1" width="200" height="0" align="left">|<img src="http://i.imgur.com/UR9rIGc.png?1" width="200" height="0" align="left">|
 |---------------------|-----------------------------|
-| Category | Utility |
+| Category | Thermal |
 | Mass                | 0.4 t                       |
 | Tolerance           | 20.0 m/s Impact             |
 | Tolerance           | 50 Gees, 4,000 kPA Pressure |
