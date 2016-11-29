@@ -2,7 +2,7 @@
 
 |<img src="http://i.imgur.com/kpvhMhV.png?1" width="200" height="0" align="left">|<img src="http://i.imgur.com/kpvhMhV.png?1" width="200" height="0" align="left">|
 |---------------------|-----------------------------|
-| Category | Engines |
+| Category | Aerodynamics |
 | Mass                | 0.185 t                       |
 | Tolerance           | 10.0 m/s Impact             |
 | Tolerance           | 50 Gees, 4,000 kPA Pressure |
