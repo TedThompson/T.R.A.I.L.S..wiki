@@ -1,4 +1,4 @@
-<p align="center">![](http://i.imgur.com/hrhLL2K.png)
+<p align="center">![Figure A](http://i.imgur.com/hrhLL2K.png)
 <p align="center">Fig. A
 
 <p align="center">![](http://i.imgur.com/3iqSHUs.png)
